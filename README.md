@@ -13,4 +13,4 @@ ONBOARDING SCREENS
 
 ![Demo](./preview/demo.gif)
 
-<a href="https://github.com/borisADN/ecoleConnect-Mobile/raw/refs/heads/main/preview/video.mp4" target="_blank" rel="noopener noreferrer">▶️ Voir la vidéo</a>
+<a href="https://github.com/borisADN/tontineApp-Mobile/raw/refs/heads/main/preview/video.mp4" target="_blank" rel="noopener noreferrer">▶️ Voir la vidéo</a>

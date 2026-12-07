@@ -36,6 +36,3 @@ class MyApp extends StatelessWidget {
     );
   }
 }
-
-
-//https://github.com/borisADN/tontineApp-Mobile
